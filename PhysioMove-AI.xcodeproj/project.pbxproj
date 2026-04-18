@@ -1,0 +1,768 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0152B5CAA56F5F0ECEFBE69E /* TutorialPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7573C4DEA78238C4CE95D53 /* TutorialPlayerView.swift */; };
+		04A6E76E216F9E405E3EE1DB /* ExerciseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D758DD97BF23AC25C120C6A2 /* ExerciseDetailView.swift */; };
+		086F1C935EF86F9F4CD350B7 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21CAAE0667DEFC21D8F3CADE /* AppConfiguration.swift */; };
+		096785A7C6F6B0916D43B657 /* AssessmentSessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D649D7C446C57A0FD580C18 /* AssessmentSessionViewModel.swift */; };
+		0DFFE53ACE579BE9016D462B /* RootCoordinatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E5E4183E22594A54F85198C /* RootCoordinatorView.swift */; };
+		12E3759DB785214012B578C7 /* AssessmentSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF27A118EFF8455BBE1DDC02 /* AssessmentSessionView.swift */; };
+		1696DA45B8EF5938C124EA02 /* ExerciseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A2A64DFDF7068DBCEFE3DCB /* ExerciseListView.swift */; };
+		177D3D847CA7E3EDB3385E4F /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C61F8E2AAA9BFA34E35CB4 /* OnboardingView.swift */; };
+		1A471B0C9F31B4701F48AC4F /* PoseSkeletonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA80AA85DEF96D690053BA34 /* PoseSkeletonView.swift */; };
+		1CCB3228AD34EC839048BD17 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C61F8E2AAA9BFA34E35CB4 /* OnboardingView.swift */; };
+		1D097EA9663B19A6ADFAF756 /* AssessmentSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF27A118EFF8455BBE1DDC02 /* AssessmentSessionView.swift */; };
+		247593233D44FF364AFE9767 /* SessionCompletionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47E76AE5A2EE64FFA62C287C /* SessionCompletionView.swift */; };
+		2795CFDCBD1577210F506AB7 /* AssessmentSessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D649D7C446C57A0FD580C18 /* AssessmentSessionViewModel.swift */; };
+		2A541FEDA31337093201ADCB /* IOSTemplateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B971A26A2A223709B8ABACB2 /* IOSTemplateApp.swift */; };
+		31C5F1EC40D5849637587E27 /* CameraSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C047867893329E32AEA957 /* CameraSetupView.swift */; };
+		3506B172D385CFAE3C0A4337 /* TutorialPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7573C4DEA78238C4CE95D53 /* TutorialPlayerView.swift */; };
+		37B019A048E3D40D71E81C22 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41063278E7205925BDEBE1B3 /* AppCoordinator.swift */; };
+		39B01064EA04ECE87078B7F5 /* AppController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32ECD1A702C955F5FD79F379 /* AppController.swift */; };
+		3A3B1A844B054B6828426A7A /* IOSTemplateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B971A26A2A223709B8ABACB2 /* IOSTemplateApp.swift */; };
+		3BDF2F41084DBCE279766FD3 /* TemplateDomain in Frameworks */ = {isa = PBXBuildFile; productRef = 9DB099A631DC56C456459B8C /* TemplateDomain */; };
+		41D0FBD662139512E636D3DE /* ExerciseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D758DD97BF23AC25C120C6A2 /* ExerciseDetailView.swift */; };
+		498EE2121423D1669764EC66 /* AppController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32ECD1A702C955F5FD79F379 /* AppController.swift */; };
+		4A8926E0521BD01049917AEE /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7C91A7BDC5562BA36071590 /* SplashView.swift */; };
+		4AC8F22F481DF9CBE3BB7398 /* TemplateData in Frameworks */ = {isa = PBXBuildFile; productRef = 1612981954FF2976EE977D8C /* TemplateData */; };
+		4BC9EDF704DDB7DF05087DB1 /* SessionCompletionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47E76AE5A2EE64FFA62C287C /* SessionCompletionView.swift */; };
+		4F38180C16C0968D5AE28106 /* RootCoordinatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E5E4183E22594A54F85198C /* RootCoordinatorView.swift */; };
+		5E050F51EC9C82EDFE4B388B /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AC1FC9405AB63001D756556 /* CameraPreviewView.swift */; };
+		61870918CA39AC64C825AD7D /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23C61F8E2AAA9BFA34E35CB4 /* OnboardingView.swift */; };
+		65E0B689AC9F691D75A13A9D /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21CAAE0667DEFC21D8F3CADE /* AppConfiguration.swift */; };
+		6A58877AAB29E5E992360BD7 /* ExerciseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A2A64DFDF7068DBCEFE3DCB /* ExerciseListView.swift */; };
+		6CD0A406A3CA33BCEE7EEF44 /* PoseSkeletonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA80AA85DEF96D690053BA34 /* PoseSkeletonView.swift */; };
+		6EE2E7C432FAF811CCC937C3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2C6DAE3DD4775E0D10E74E9D /* Assets.xcassets */; };
+		73415BFD0A2C760E2EB66D76 /* PoseSkeletonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA80AA85DEF96D690053BA34 /* PoseSkeletonView.swift */; };
+		7416A37A95FC529EA32766CE /* TemplateData in Frameworks */ = {isa = PBXBuildFile; productRef = A5DF896ACF48CE395BC6D845 /* TemplateData */; };
+		74F4F1FE17EF17942C10C5CB /* CameraSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C047867893329E32AEA957 /* CameraSetupView.swift */; };
+		770055561033B6ED0EBD3ACC /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AC1FC9405AB63001D756556 /* CameraPreviewView.swift */; };
+		7B64D3E542DCAB1B79273457 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41063278E7205925BDEBE1B3 /* AppCoordinator.swift */; };
+		7C0427667BEF3F509BDD954E /* RootCoordinatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E5E4183E22594A54F85198C /* RootCoordinatorView.swift */; };
+		7DD3EF7C5BBF5D79BA6A63A2 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7C91A7BDC5562BA36071590 /* SplashView.swift */; };
+		8AD65C27CD6948247FBEFB19 /* ExerciseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D758DD97BF23AC25C120C6A2 /* ExerciseDetailView.swift */; };
+		8D855394E48C9F8B87A090D6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2C6DAE3DD4775E0D10E74E9D /* Assets.xcassets */; };
+		8E999BED621A99FC4F8ABF63 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2C6DAE3DD4775E0D10E74E9D /* Assets.xcassets */; };
+		92788B5B9D8313FBD4185F9C /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7C91A7BDC5562BA36071590 /* SplashView.swift */; };
+		94BA1EB691C2247207D6CFD2 /* TemplateData in Frameworks */ = {isa = PBXBuildFile; productRef = DB474DE7CDDB0F3E5860C64F /* TemplateData */; };
+		96C7F9827870AF0EC3FE730C /* ExerciseRegionGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D3DCFCA75E185D20D67D316 /* ExerciseRegionGridView.swift */; };
+		97BF9F78635F9CD766E4FF75 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AC1FC9405AB63001D756556 /* CameraPreviewView.swift */; };
+		A0530D677E292FCD909A34C3 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6855E9CA6F604CD45E5C493 /* AppTheme.swift */; };
+		A64F9BC9647C0035A69B8AB3 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB259AD88AE9CFADBEC67EF3 /* AppRoute.swift */; };
+		A9C184A998C846DF207F3174 /* TutorialPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7573C4DEA78238C4CE95D53 /* TutorialPlayerView.swift */; };
+		B0811C872F1EC0961331D151 /* ExerciseRegionGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D3DCFCA75E185D20D67D316 /* ExerciseRegionGridView.swift */; };
+		B890CDF63BFED52849F955FB /* ExerciseRegionGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D3DCFCA75E185D20D67D316 /* ExerciseRegionGridView.swift */; };
+		C44C49151175BD3100DA6327 /* AssessmentSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF27A118EFF8455BBE1DDC02 /* AssessmentSessionView.swift */; };
+		C4D7E9062E4B9A82AF478B62 /* AssessmentSessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D649D7C446C57A0FD580C18 /* AssessmentSessionViewModel.swift */; };
+		C6F46B9279837220276C656F /* IOSTemplateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B971A26A2A223709B8ABACB2 /* IOSTemplateApp.swift */; };
+		C71845BEE512EB69CE9DFD3F /* AppController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32ECD1A702C955F5FD79F379 /* AppController.swift */; };
+		C76569E04B43E5D5FC5436A6 /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21CAAE0667DEFC21D8F3CADE /* AppConfiguration.swift */; };
+		CB966C3FF2CD511A02835777 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB259AD88AE9CFADBEC67EF3 /* AppRoute.swift */; };
+		D141FD79636AB3DBE34160B5 /* ExerciseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A2A64DFDF7068DBCEFE3DCB /* ExerciseListView.swift */; };
+		D1FAF0D48A8CDB3890BBF83B /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41063278E7205925BDEBE1B3 /* AppCoordinator.swift */; };
+		D9E41FE9FBE98B0BF3CDEEC4 /* TemplateDomain in Frameworks */ = {isa = PBXBuildFile; productRef = B9AFA8855575A3C4AB553B4B /* TemplateDomain */; };
+		E33D20DC022A3607B3D4F724 /* TemplateDomain in Frameworks */ = {isa = PBXBuildFile; productRef = F055E287A7784BF1FEA4A609 /* TemplateDomain */; };
+		EDC65CA5B2C5C13E91793230 /* SessionCompletionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47E76AE5A2EE64FFA62C287C /* SessionCompletionView.swift */; };
+		F094ADE2A3CDDF87E0BE8DF3 /* CameraSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48C047867893329E32AEA957 /* CameraSetupView.swift */; };
+		F3EA7F455B4A00A764ED9964 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB259AD88AE9CFADBEC67EF3 /* AppRoute.swift */; };
+		F9A65765BBEC0C44A6DD3FF7 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6855E9CA6F604CD45E5C493 /* AppTheme.swift */; };
+		FFBB359494BA3D7153EE0BF9 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6855E9CA6F604CD45E5C493 /* AppTheme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		065E70AAD1060FD5F247A4C3 /* PhysioMove-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "PhysioMove-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0AC1FC9405AB63001D756556 /* CameraPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		0E5E4183E22594A54F85198C /* RootCoordinatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootCoordinatorView.swift; sourceTree = "<group>"; };
+		133C6162A03467A0450DA74E /* PhysioMove.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PhysioMove.entitlements; sourceTree = "<group>"; };
+		1D3DCFCA75E185D20D67D316 /* ExerciseRegionGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseRegionGridView.swift; sourceTree = "<group>"; };
+		1D649D7C446C57A0FD580C18 /* AssessmentSessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentSessionViewModel.swift; sourceTree = "<group>"; };
+		21CAAE0667DEFC21D8F3CADE /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		23C61F8E2AAA9BFA34E35CB4 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		2C6DAE3DD4775E0D10E74E9D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		32ECD1A702C955F5FD79F379 /* AppController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppController.swift; sourceTree = "<group>"; };
+		3A2A64DFDF7068DBCEFE3DCB /* ExerciseListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseListView.swift; sourceTree = "<group>"; };
+		3CE98FFFB6A6FC77FDD01053 /* PhysioMove-iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "PhysioMove-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		41063278E7205925BDEBE1B3 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		47E76AE5A2EE64FFA62C287C /* SessionCompletionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionCompletionView.swift; sourceTree = "<group>"; };
+		48C047867893329E32AEA957 /* CameraSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraSetupView.swift; sourceTree = "<group>"; };
+		7D84EA04FC7DD6FC2574F7F0 /* PhysioMove-visionOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "PhysioMove-visionOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A08973B569641E29ECD29B26 /* TemplateDomain */ = {isa = PBXFileReference; lastKnownFileType = folder; name = TemplateDomain; path = Packages/TemplateDomain; sourceTree = SOURCE_ROOT; };
+		AA80AA85DEF96D690053BA34 /* PoseSkeletonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseSkeletonView.swift; sourceTree = "<group>"; };
+		B6855E9CA6F604CD45E5C493 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		B971A26A2A223709B8ABACB2 /* IOSTemplateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IOSTemplateApp.swift; sourceTree = "<group>"; };
+		C45C57993DAEEB5257C49B6E /* TemplateData */ = {isa = PBXFileReference; lastKnownFileType = folder; name = TemplateData; path = Packages/TemplateData; sourceTree = SOURCE_ROOT; };
+		D7573C4DEA78238C4CE95D53 /* TutorialPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorialPlayerView.swift; sourceTree = "<group>"; };
+		D758DD97BF23AC25C120C6A2 /* ExerciseDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseDetailView.swift; sourceTree = "<group>"; };
+		DB259AD88AE9CFADBEC67EF3 /* AppRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRoute.swift; sourceTree = "<group>"; };
+		E7C91A7BDC5562BA36071590 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		EF27A118EFF8455BBE1DDC02 /* AssessmentSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AssessmentSessionView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		28DD2DE98C6FFB65408B3CAF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E33D20DC022A3607B3D4F724 /* TemplateDomain in Frameworks */,
+				4AC8F22F481DF9CBE3BB7398 /* TemplateData in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3407801FBFBCC638AEFA95C7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9E41FE9FBE98B0BF3CDEEC4 /* TemplateDomain in Frameworks */,
+				94BA1EB691C2247207D6CFD2 /* TemplateData in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		48B8869D838F3F95E67AF972 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3BDF2F41084DBCE279766FD3 /* TemplateDomain in Frameworks */,
+				7416A37A95FC529EA32766CE /* TemplateData in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		19EDFD4BC71EC7B3E08DC4AD /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				E7C91A7BDC5562BA36071590 /* SplashView.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		56885B20105B3D8DDE86A7D6 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				91F99BCAF04535D488CB3A72 /* Assessment */,
+				A7E7C650A667045EE39073F7 /* Exercises */,
+				971979C38863D2E666AA9B2D /* Onboarding */,
+				19EDFD4BC71EC7B3E08DC4AD /* Splash */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		68ADE22DD09A021FD02A482B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D8D05F6580AA6A10FB171B85 /* Configuration */,
+				56885B20105B3D8DDE86A7D6 /* Features */,
+				7227DD9362AFC1BABD8C6BBA /* Navigation */,
+				32ECD1A702C955F5FD79F379 /* AppController.swift */,
+				B6855E9CA6F604CD45E5C493 /* AppTheme.swift */,
+				2C6DAE3DD4775E0D10E74E9D /* Assets.xcassets */,
+				B971A26A2A223709B8ABACB2 /* IOSTemplateApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7227DD9362AFC1BABD8C6BBA /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				41063278E7205925BDEBE1B3 /* AppCoordinator.swift */,
+				DB259AD88AE9CFADBEC67EF3 /* AppRoute.swift */,
+				0E5E4183E22594A54F85198C /* RootCoordinatorView.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		91F99BCAF04535D488CB3A72 /* Assessment */ = {
+			isa = PBXGroup;
+			children = (
+				EF27A118EFF8455BBE1DDC02 /* AssessmentSessionView.swift */,
+				1D649D7C446C57A0FD580C18 /* AssessmentSessionViewModel.swift */,
+				0AC1FC9405AB63001D756556 /* CameraPreviewView.swift */,
+				AA80AA85DEF96D690053BA34 /* PoseSkeletonView.swift */,
+				47E76AE5A2EE64FFA62C287C /* SessionCompletionView.swift */,
+			);
+			path = Assessment;
+			sourceTree = "<group>";
+		};
+		971979C38863D2E666AA9B2D /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				23C61F8E2AAA9BFA34E35CB4 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		A7E7C650A667045EE39073F7 /* Exercises */ = {
+			isa = PBXGroup;
+			children = (
+				48C047867893329E32AEA957 /* CameraSetupView.swift */,
+				D758DD97BF23AC25C120C6A2 /* ExerciseDetailView.swift */,
+				3A2A64DFDF7068DBCEFE3DCB /* ExerciseListView.swift */,
+				1D3DCFCA75E185D20D67D316 /* ExerciseRegionGridView.swift */,
+				D7573C4DEA78238C4CE95D53 /* TutorialPlayerView.swift */,
+			);
+			path = Exercises;
+			sourceTree = "<group>";
+		};
+		B7FA86FD8B788299C595E8BF /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				C45C57993DAEEB5257C49B6E /* TemplateData */,
+				A08973B569641E29ECD29B26 /* TemplateDomain */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		D8D05F6580AA6A10FB171B85 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				21CAAE0667DEFC21D8F3CADE /* AppConfiguration.swift */,
+				133C6162A03467A0450DA74E /* PhysioMove.entitlements */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		DD6F82FD7839C84661111E56 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3CE98FFFB6A6FC77FDD01053 /* PhysioMove-iOS.app */,
+				065E70AAD1060FD5F247A4C3 /* PhysioMove-macOS.app */,
+				7D84EA04FC7DD6FC2574F7F0 /* PhysioMove-visionOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EE6154C4CBE6EEF433BF95E8 = {
+			isa = PBXGroup;
+			children = (
+				68ADE22DD09A021FD02A482B /* App */,
+				B7FA86FD8B788299C595E8BF /* Packages */,
+				DD6F82FD7839C84661111E56 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6FFF9F44DCD8D78885E78421 /* PhysioMove-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FFDCC2F5DDABB3BD2B3E574B /* Build configuration list for PBXNativeTarget "PhysioMove-macOS" */;
+			buildPhases = (
+				C46CC81888974FABFB0249FD /* Sources */,
+				F9AD400209C2B598DE7FCBB5 /* Resources */,
+				3407801FBFBCC638AEFA95C7 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "PhysioMove-macOS";
+			packageProductDependencies = (
+				B9AFA8855575A3C4AB553B4B /* TemplateDomain */,
+				DB474DE7CDDB0F3E5860C64F /* TemplateData */,
+			);
+			productName = "PhysioMove-macOS";
+			productReference = 065E70AAD1060FD5F247A4C3 /* PhysioMove-macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8C2F0DDA8E6B6668C6005485 /* PhysioMove-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A3E7976F8BD2EB565B8FF04C /* Build configuration list for PBXNativeTarget "PhysioMove-iOS" */;
+			buildPhases = (
+				05FFA0EFE791AC80CBA69DA0 /* Sources */,
+				6A7BB4636BA4A6F4D46AA6BF /* Resources */,
+				48B8869D838F3F95E67AF972 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "PhysioMove-iOS";
+			packageProductDependencies = (
+				9DB099A631DC56C456459B8C /* TemplateDomain */,
+				A5DF896ACF48CE395BC6D845 /* TemplateData */,
+			);
+			productName = "PhysioMove-iOS";
+			productReference = 3CE98FFFB6A6FC77FDD01053 /* PhysioMove-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CD8E29EB10C432E3997843C4 /* PhysioMove-visionOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 79EEF4E46908315907B2AA34 /* Build configuration list for PBXNativeTarget "PhysioMove-visionOS" */;
+			buildPhases = (
+				CC9FA62C416FBDB799DFEE25 /* Sources */,
+				B10FF3A08E91941BB14DD83F /* Resources */,
+				28DD2DE98C6FFB65408B3CAF /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "PhysioMove-visionOS";
+			packageProductDependencies = (
+				F055E287A7784BF1FEA4A609 /* TemplateDomain */,
+				1612981954FF2976EE977D8C /* TemplateData */,
+			);
+			productName = "PhysioMove-visionOS";
+			productReference = 7D84EA04FC7DD6FC2574F7F0 /* PhysioMove-visionOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4C51B6254BF5469B0709318D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 71C91B9EAF7928DDEE9C4799 /* Build configuration list for PBXProject "PhysioMove-AI" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = EE6154C4CBE6EEF433BF95E8;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				41B1B49BC07D7BF678325034 /* XCLocalSwiftPackageReference "Packages/TemplateData" */,
+				D7346AEE06E29AAB11E7DC5D /* XCLocalSwiftPackageReference "Packages/TemplateDomain" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DD6F82FD7839C84661111E56 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8C2F0DDA8E6B6668C6005485 /* PhysioMove-iOS */,
+				6FFF9F44DCD8D78885E78421 /* PhysioMove-macOS */,
+				CD8E29EB10C432E3997843C4 /* PhysioMove-visionOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A7BB4636BA4A6F4D46AA6BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E999BED621A99FC4F8ABF63 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B10FF3A08E91941BB14DD83F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8D855394E48C9F8B87A090D6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9AD400209C2B598DE7FCBB5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6EE2E7C432FAF811CCC937C3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		05FFA0EFE791AC80CBA69DA0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65E0B689AC9F691D75A13A9D /* AppConfiguration.swift in Sources */,
+				C71845BEE512EB69CE9DFD3F /* AppController.swift in Sources */,
+				D1FAF0D48A8CDB3890BBF83B /* AppCoordinator.swift in Sources */,
+				F3EA7F455B4A00A764ED9964 /* AppRoute.swift in Sources */,
+				A0530D677E292FCD909A34C3 /* AppTheme.swift in Sources */,
+				12E3759DB785214012B578C7 /* AssessmentSessionView.swift in Sources */,
+				C4D7E9062E4B9A82AF478B62 /* AssessmentSessionViewModel.swift in Sources */,
+				97BF9F78635F9CD766E4FF75 /* CameraPreviewView.swift in Sources */,
+				31C5F1EC40D5849637587E27 /* CameraSetupView.swift in Sources */,
+				04A6E76E216F9E405E3EE1DB /* ExerciseDetailView.swift in Sources */,
+				6A58877AAB29E5E992360BD7 /* ExerciseListView.swift in Sources */,
+				B890CDF63BFED52849F955FB /* ExerciseRegionGridView.swift in Sources */,
+				3A3B1A844B054B6828426A7A /* IOSTemplateApp.swift in Sources */,
+				177D3D847CA7E3EDB3385E4F /* OnboardingView.swift in Sources */,
+				73415BFD0A2C760E2EB66D76 /* PoseSkeletonView.swift in Sources */,
+				7C0427667BEF3F509BDD954E /* RootCoordinatorView.swift in Sources */,
+				EDC65CA5B2C5C13E91793230 /* SessionCompletionView.swift in Sources */,
+				7DD3EF7C5BBF5D79BA6A63A2 /* SplashView.swift in Sources */,
+				0152B5CAA56F5F0ECEFBE69E /* TutorialPlayerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C46CC81888974FABFB0249FD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				086F1C935EF86F9F4CD350B7 /* AppConfiguration.swift in Sources */,
+				39B01064EA04ECE87078B7F5 /* AppController.swift in Sources */,
+				37B019A048E3D40D71E81C22 /* AppCoordinator.swift in Sources */,
+				CB966C3FF2CD511A02835777 /* AppRoute.swift in Sources */,
+				FFBB359494BA3D7153EE0BF9 /* AppTheme.swift in Sources */,
+				1D097EA9663B19A6ADFAF756 /* AssessmentSessionView.swift in Sources */,
+				2795CFDCBD1577210F506AB7 /* AssessmentSessionViewModel.swift in Sources */,
+				5E050F51EC9C82EDFE4B388B /* CameraPreviewView.swift in Sources */,
+				74F4F1FE17EF17942C10C5CB /* CameraSetupView.swift in Sources */,
+				8AD65C27CD6948247FBEFB19 /* ExerciseDetailView.swift in Sources */,
+				1696DA45B8EF5938C124EA02 /* ExerciseListView.swift in Sources */,
+				B0811C872F1EC0961331D151 /* ExerciseRegionGridView.swift in Sources */,
+				2A541FEDA31337093201ADCB /* IOSTemplateApp.swift in Sources */,
+				61870918CA39AC64C825AD7D /* OnboardingView.swift in Sources */,
+				1A471B0C9F31B4701F48AC4F /* PoseSkeletonView.swift in Sources */,
+				0DFFE53ACE579BE9016D462B /* RootCoordinatorView.swift in Sources */,
+				4BC9EDF704DDB7DF05087DB1 /* SessionCompletionView.swift in Sources */,
+				92788B5B9D8313FBD4185F9C /* SplashView.swift in Sources */,
+				A9C184A998C846DF207F3174 /* TutorialPlayerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC9FA62C416FBDB799DFEE25 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C76569E04B43E5D5FC5436A6 /* AppConfiguration.swift in Sources */,
+				498EE2121423D1669764EC66 /* AppController.swift in Sources */,
+				7B64D3E542DCAB1B79273457 /* AppCoordinator.swift in Sources */,
+				A64F9BC9647C0035A69B8AB3 /* AppRoute.swift in Sources */,
+				F9A65765BBEC0C44A6DD3FF7 /* AppTheme.swift in Sources */,
+				C44C49151175BD3100DA6327 /* AssessmentSessionView.swift in Sources */,
+				096785A7C6F6B0916D43B657 /* AssessmentSessionViewModel.swift in Sources */,
+				770055561033B6ED0EBD3ACC /* CameraPreviewView.swift in Sources */,
+				F094ADE2A3CDDF87E0BE8DF3 /* CameraSetupView.swift in Sources */,
+				41D0FBD662139512E636D3DE /* ExerciseDetailView.swift in Sources */,
+				D141FD79636AB3DBE34160B5 /* ExerciseListView.swift in Sources */,
+				96C7F9827870AF0EC3FE730C /* ExerciseRegionGridView.swift in Sources */,
+				C6F46B9279837220276C656F /* IOSTemplateApp.swift in Sources */,
+				1CCB3228AD34EC839048BD17 /* OnboardingView.swift in Sources */,
+				6CD0A406A3CA33BCEE7EEF44 /* PoseSkeletonView.swift in Sources */,
+				4F38180C16C0968D5AE28106 /* RootCoordinatorView.swift in Sources */,
+				247593233D44FF364AFE9767 /* SessionCompletionView.swift in Sources */,
+				4A8926E0521BD01049917AEE /* SplashView.swift in Sources */,
+				3506B172D385CFAE3C0A4337 /* TutorialPlayerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		742DA978E2CBB3190E5254DD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.physiomove.ai.vision;
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 1.0;
+			};
+			name = Release;
+		};
+		83F7E0E9A7E6051D373C62E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.physiomove.ai.vision;
+				SDKROOT = xros;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 1.0;
+			};
+			name = Debug;
+		};
+		9DF3A043645248B31BFED57F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "PhysioMove uses your camera on-device to give movement feedback. Nothing is recorded or sent anywhere.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				XROS_DEPLOYMENT_TARGET = 1.0;
+			};
+			name = Release;
+		};
+		A00858ED747DEB67251DAB76 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.physiomove.ai;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CBDCB0F3CB5A0A82662A2356 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.physiomove.ai;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DDD15D899C7CC5470437D493 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Configuration/PhysioMove.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.physiomove.ai.mac;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		E6D69FD7DB93701E7D60A200 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Configuration/PhysioMove.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.physiomove.ai.mac;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		E783E17FCA34C24A1AF1AE65 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
+				INFOPLIST_KEY_NSCameraUsageDescription = "PhysioMove uses your camera on-device to give movement feedback. Nothing is recorded or sent anywhere.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				XROS_DEPLOYMENT_TARGET = 1.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		71C91B9EAF7928DDEE9C4799 /* Build configuration list for PBXProject "PhysioMove-AI" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E783E17FCA34C24A1AF1AE65 /* Debug */,
+				9DF3A043645248B31BFED57F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		79EEF4E46908315907B2AA34 /* Build configuration list for PBXNativeTarget "PhysioMove-visionOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83F7E0E9A7E6051D373C62E1 /* Debug */,
+				742DA978E2CBB3190E5254DD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A3E7976F8BD2EB565B8FF04C /* Build configuration list for PBXNativeTarget "PhysioMove-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00858ED747DEB67251DAB76 /* Debug */,
+				CBDCB0F3CB5A0A82662A2356 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FFDCC2F5DDABB3BD2B3E574B /* Build configuration list for PBXNativeTarget "PhysioMove-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDD15D899C7CC5470437D493 /* Debug */,
+				E6D69FD7DB93701E7D60A200 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		41B1B49BC07D7BF678325034 /* XCLocalSwiftPackageReference "Packages/TemplateData" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TemplateData;
+		};
+		D7346AEE06E29AAB11E7DC5D /* XCLocalSwiftPackageReference "Packages/TemplateDomain" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TemplateDomain;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1612981954FF2976EE977D8C /* TemplateData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TemplateData;
+		};
+		9DB099A631DC56C456459B8C /* TemplateDomain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TemplateDomain;
+		};
+		A5DF896ACF48CE395BC6D845 /* TemplateData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TemplateData;
+		};
+		B9AFA8855575A3C4AB553B4B /* TemplateDomain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TemplateDomain;
+		};
+		DB474DE7CDDB0F3E5860C64F /* TemplateData */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TemplateData;
+		};
+		F055E287A7784BF1FEA4A609 /* TemplateDomain */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TemplateDomain;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4C51B6254BF5469B0709318D /* Project object */;
+}

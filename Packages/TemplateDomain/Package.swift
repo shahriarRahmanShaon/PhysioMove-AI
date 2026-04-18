@@ -3,11 +3,19 @@ import PackageDescription
 
 let package = Package(
     name: "TemplateDomain",
-    platforms: [.iOS(.v17)],
+    platforms: [
+        .iOS(.v17),
+        .macOS(.v14),
+        .visionOS(.v1),
+    ],
     products: [
         .library(name: "TemplateDomain", targets: ["TemplateDomain"]),
     ],
     targets: [
         .target(name: "TemplateDomain"),
+        .testTarget(
+            name: "TemplateDomainTests",
+            dependencies: ["TemplateDomain"]
+        ),
     ]
 )

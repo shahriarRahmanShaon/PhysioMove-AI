@@ -1,19 +1,23 @@
 import Foundation
 import TemplateData
+import TemplateDomain
 
 struct AppConfiguration: Sendable {
-    var newsFeedBaseURL: URL
-    var keychainService: String
+    var preferredPoseProvider: PoseProviderKind
+    var enableMediaPipe: Bool
+    var defaultCamera: CameraPreference
 
     static let `default` = AppConfiguration(
-        newsFeedBaseURL: URL(string: "https://api.spaceflightnewsapi.net/v4")!,
-        keychainService: "com.template.ios-template"
+        preferredPoseProvider: .vision,
+        enableMediaPipe: false,
+        defaultCamera: .frontSelf
     )
 
     var templateDataConfiguration: TemplateDataConfiguration {
         TemplateDataConfiguration(
-            newsFeedBaseURL: newsFeedBaseURL,
-            keychainService: keychainService
+            preferredPoseProvider: preferredPoseProvider,
+            enableMediaPipe: enableMediaPipe,
+            defaultCamera: defaultCamera
         )
     }
 }

@@ -1,11 +1,18 @@
 import Foundation
+import TemplateDomain
 
 public struct TemplateDataConfiguration: Sendable {
-    public let newsFeedBaseURL: URL
-    public let keychainService: String
+    public var preferredPoseProvider: PoseProviderKind
+    public var enableMediaPipe: Bool
+    public var defaultCamera: CameraPreference
 
-    public init(newsFeedBaseURL: URL, keychainService: String) {
-        self.newsFeedBaseURL = newsFeedBaseURL
-        self.keychainService = keychainService
+    public init(
+        preferredPoseProvider: PoseProviderKind = .vision,
+        enableMediaPipe: Bool = false,
+        defaultCamera: CameraPreference = .frontSelf
+    ) {
+        self.preferredPoseProvider = preferredPoseProvider
+        self.enableMediaPipe = enableMediaPipe
+        self.defaultCamera = defaultCamera
     }
 }

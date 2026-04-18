@@ -3,7 +3,11 @@ import PackageDescription
 
 let package = Package(
     name: "TemplateData",
-    platforms: [.iOS(.v17)],
+    platforms: [
+        .iOS(.v17),
+        .macOS(.v14),
+        .visionOS(.v1),
+    ],
     products: [
         .library(name: "TemplateData", targets: ["TemplateData"]),
     ],

@@ -1,30 +1,43 @@
 import Combine
 import SwiftUI
 import TemplateData
+import TemplateDomain
 
 @MainActor
 final class AppController: ObservableObject {
-    @Published private(set) var isAuthenticated: Bool
+    @Published var hasCompletedOnboarding: Bool
 
     let services: TemplateDataServices
     let coordinator: AppCoordinator
-    let loginViewModel: LoginViewModel
-    let homeViewModel: HomeViewModel
+
+    private let onboardingKey = "com.physiomove.onboarding.completed"
 
     init(configuration: AppConfiguration = .default) {
-        let services = TemplateDataServices(configuration: configuration.templateDataConfiguration)
-        self.services = services
+        self.services = TemplateDataServices(configuration: configuration.templateDataConfiguration)
         self.coordinator = AppCoordinator()
-        self.isAuthenticated = services.authRepository.hasStoredCredential
-        self.homeViewModel = HomeViewModel(newsFeedRepository: services.newsFeedRepository)
-        self.loginViewModel = LoginViewModel(authRepository: services.authRepository)
-        self.loginViewModel.onAuthenticated = { [weak self] in
-            self?.isAuthenticated = true
-        }
+        self.hasCompletedOnboarding = UserDefaults.standard.bool(forKey: onboardingKey)
     }
 
-    func logout() {
-        try? services.authRepository.logout()
-        isAuthenticated = false
+    func completeOnboarding() {
+        hasCompletedOnboarding = true
+        UserDefaults.standard.set(true, forKey: onboardingKey)
+    }
+
+    func resetOnboarding() {
+        hasCompletedOnboarding = false
+        UserDefaults.standard.set(false, forKey: onboardingKey)
+    }
+
+    func makeSessionEngine(for id: ExerciseID) -> ExerciseSessionEngine? {
+        services.makeSessionEngine(for: id)
+    }
+
+    var allRegions: [BodyRegion] {
+        let available = Set(services.registry.allMetadata().map(\.region))
+        return BodyRegion.allCases.filter(available.contains)
+    }
+
+    func metadata(for region: BodyRegion) -> [ExerciseMetadata] {
+        services.registry.metadata(in: region)
     }
 }

@@ -1,0 +1,7 @@
+.DS_Store
+DerivedData/
+DerivedData
+iOS-template.xcodeproj/
+*.xcworkspace
+.swiftpm
+Packages/**/.build
